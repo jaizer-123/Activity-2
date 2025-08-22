@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Create your Profile Card</h1>
+
+    <div class="container">
+        <div class="input-section">
+            <h2>Enter Your Information</h2>
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Your Name"><br><br>
+
+            <label for="jobTitle">Student Number:</label>
+            <input type="text" id="jobTitle" placeholder="Your Student Number"><br><br>
+
+            <label for="favColor">Favorite Color:</label>
+            <input type="color" id="favColor"><br><br>
+
+            <button id="submitBtn">Submit Card</button>
+        </div>
+
+        <div class="profile-card" id="profileCard">
+            <h2>Your Profile Card</h2>
+            <p id="cardName">Name</p>
+            <p id="cardJobTitle">Student Number</p>
+            <p><span id="likesCount">0</span> Likes</p>
+            <button id="likeBtn">Like</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
